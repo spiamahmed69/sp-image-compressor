@@ -1,0 +1,30 @@
+/* SP Image Compressor — responsive breakpoints */
+@media (max-width: 900px){
+  .hero-grid{grid-template-columns:1fr}
+  .settings-grid{grid-template-columns:repeat(2,1fr)}
+  .card-controls{grid-template-columns:repeat(2,1fr)}
+  .totals{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:1.8rem}
+}
+@media (max-width: 600px){
+  body{font-size:15px}
+  .header-inner{padding:10px 14px}
+  .main-nav a{padding:7px 9px;font-size:.88rem}
+  .wrap{padding:0 14px}
+  .panel{padding:16px}
+  .settings-grid{grid-template-columns:1fr}
+  .card-controls{grid-template-columns:1fr}
+  .thumbs{grid-template-columns:1fr}
+  .totals{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .dev-card{flex-direction:column}
+  .kv{grid-template-columns:1fr}
+  .kv dt{margin-top:8px}
+  h1{font-size:1.55rem}
+  h2{font-size:1.3rem}
+  .btn{padding:10px 13px}
+  .hero{padding:26px 0 18px}
+  .compare-wrap{max-height:300px}
+  .compare-wrap img{max-height:300px}
+}
